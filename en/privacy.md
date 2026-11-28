@@ -120,6 +120,12 @@ The exceptions:
 - push notifications: the phone's push token and the notification text pass through Expo and Apple, including on servers in the USA;
 - emails you send us at {{ site.support_email }}: Google stores them, including on servers outside the EU.
 
+**Why data can go to the USA.** The USA isn't a party to Convention No. 108, so these exceptions rest on their own grounds:
+
+- **Ukrainian law.** The transfer is needed to perform our contract with you, in your interest: to deliver the push notifications you turned on, or to answer the email you sent us. Article 29 of the Law of Ukraine "On Personal Data Protection" provides for this ground.
+- **Expo** (650 Industries, Inc.) and **Google LLC** take part in the EU-U.S. Data Privacy Framework, for which the European Commission has decided that the USA provides an adequate level of protection (Article 45 GDPR). Where the law requires it, they also use the European Commission's standard contractual clauses.
+- **Apple** transfers data to the USA under standard contractual clauses approved by the European Commission (Article 46 GDPR). For people in the EU, that data is controlled by Apple Distribution International Limited (Ireland).
+
 ## 6. How long we keep data
 
 | Data | Retention |
