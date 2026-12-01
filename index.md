@@ -9,3 +9,4 @@ home: ./
 
 - [Підтримка](uk/support/) · [Support (English)](en/support/)
 - [Політика конфіденційності](uk/privacy/) · [Privacy Policy (English)](en/privacy/)
+- [Умови користування](uk/terms/) · [Terms of Use (English)](en/terms/)
