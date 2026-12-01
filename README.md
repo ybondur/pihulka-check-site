@@ -1,6 +1,6 @@
 # Pihulka Check — public pages
 
-The Pihulka Check privacy policy and support page, in Ukrainian and English. GitHub Pages builds it
+The Pihulka Check privacy policy, terms of use and support page, in Ukrainian and English. GitHub Pages builds it
 straight from `main` with Jekyll; there is no build step of our own.
 
 | Page | Source |
@@ -9,6 +9,8 @@ straight from `main` with Jekyll; there is no build step of our own.
 | `/en/privacy/` | `en/privacy.md` |
 | `/uk/support/` | `uk/support.md` |
 | `/en/support/` | `en/support.md` |
+| `/uk/terms/` | `uk/terms.md` |
+| `/en/terms/` | `en/terms.md` |
 
 Links between pages are relative, so the site works on `<owner>.github.io/<repo>/`
 now and on our own domain later without changes.
@@ -22,11 +24,20 @@ now and on our own domain later without changes.
   `user_consent.version` when someone registers, so a new version means a new
   date in `_config.yml` and the same date in the app.
 - Before changing a published version, copy it to `uk/privacy/<old version>.md`
-  (and `en/…`) with `permalink: /uk/privacy/<old version>/`. A consent recorded
+  (and `en/…`) with `permalink: /uk/privacy/<old version>/` and
+  `home: ../../../`. The archive sits one level deeper, so a relative link in
+  the text (such as `../terms/`) needs one more `../`. A consent recorded
   against that version has to stay provable.
 - Section 5 lists every service that receives data. When the backend's services
   change, section 5 changes with them.
 - A change that touches health data needs consent again in the app.
+
+## Changing the terms of use
+
+The same rules as the policy: both languages together, the version is
+`terms_version` (and `terms_version_date`) in `_config.yml`, the app sends the
+same date for `terms`, and a published version is copied to
+`uk/terms/<old version>.md` (and `en/…`) before it changes.
 
 ## The support address
 

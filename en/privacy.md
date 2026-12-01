@@ -26,9 +26,7 @@ Version of {{ site.privacy_version_date.en }} (`{{ site.privacy_version }}`)
 
 ## 1. Who we are and who is responsible for your data
 
-Pihulka Check is built and run by a small team of developers.
-
-The controller of your personal data, meaning the person responsible for it: **Yaroslav Bondur**, a private individual.
+Pihulka Check is built and run by **Yaroslav Bondur**, a private individual ("we", "us"). He is the controller of your personal data, meaning the person responsible for it.
 
 For any question about your data, write to **{{ site.support_email }}**. We reply within 30 days.
 
@@ -52,7 +50,7 @@ If you delete the app, this data is deleted with it.
 
 | Data | Why | Legal basis |
 | --- | --- | --- |
-| **Email** | Signing in; the email with your password reset code | Performance of a contract (the terms of use) |
+| **Email** | Signing in; the email with your password reset code | Performance of a contract (the [terms of use](../terms/)) |
 | **Password** | Signing in. We store only a one-way hash (bcrypt) and never see the password itself | Performance of a contract |
 | **Language and time zone** | Emails in your language; dose times and history in the right time zone | Performance of a contract |
 | **Medications:** name, form, dose, note (e.g. "after food"), colour, icon | Backup and sync | **Your explicit consent** (see 3.3) |
@@ -142,7 +140,7 @@ The exceptions:
 - All connections to the server use HTTPS (TLS).
 - Passwords, session tokens and reset codes are stored only as hashes.
 - The database can't be reached from the internet: only our API connects to it.
-- Only members of our team who maintain the server have access to it and to the database.
+- Only the people who maintain the server for us have access to it and to the database.
 - The sign-in key on your phone is kept in the iOS Keychain.
 
 No system is completely secure. If a breach threatens your rights, we'll notify you and the supervisory authority within the time limits set by law.
