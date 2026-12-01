@@ -34,7 +34,7 @@ If something isn't working, please include:
 
 Respond to the reminder: mark the dose as taken, snooze it or skip it. Once you respond, the repeats for that dose stop.
 
-If you don't respond, the reminder repeats (by default once more, an hour later). After that, the dose is marked as missed with no response. You can change the repeat interval and duration in the app's settings, including for each medication separately.
+If you don't respond, the reminder repeats until 23:59 of that day: by default every hour, or every 20 minutes, 40 minutes or 2 hours if you choose. If there's still no response by the end of the day, the dose is marked as missed. You can change how often it repeats in the app's settings, and separately for each medication.
 
 ### Do I need the internet?
 

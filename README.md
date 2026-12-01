@@ -57,7 +57,7 @@ new version).
 
 | The pages say | Where | In the code |
 | --- | --- | --- |
-| An unanswered reminder repeats once more, an hour later, by default | support, "How to stop the repeats" | `DEFAULT_REMINDER_SETTINGS` in pihulka-check-be `src/types/reminder-settings.ts` and pihulka-check-mobile `src/libs/settings/settings-store.ts` |
+| An unanswered reminder repeats until 23:59 of its day, every hour by default; 20 min, 40 min or 2 h to choose | support, "How to stop the repeats" | `DEFAULT_REMINDER_SETTINGS` in pihulka-check-be `src/types/reminder-settings.ts`; `DEFAULT_REMINDER_SETTINGS` and `REPEAT_INTERVAL_CHOICES` in pihulka-check-mobile `src/libs/settings/settings-store.ts`; `REPEAT_UNTIL_TIME` in `src/libs/doses/expand.ts` |
 | "Account" → "Delete account" removes the data from the server | support; privacy, summary and section 8 | Backend: `DELETE /users/me`. App: `deleteAccount` in pihulka-check-mobile `src/libs/authentication/session.ts` |
 | Signing in brings medications, schedules and history back; sync between phones | support; privacy, summary | Backend: `/sync/snapshot`. App: not built yet |
 | Signing out leaves the data on the phone, and reminders keep working | privacy, section 4 | App: `signOut` in pihulka-check-mobile `src/libs/authentication/session.ts` only ends the session |
