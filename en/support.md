@@ -65,7 +65,7 @@ Reset it from the sign-in screen. We'll email you a six-digit code that's valid 
 
 ### How do I delete my account?
 
-In the app: "Account" → "Delete account". Your data is removed from the server immediately and from backups within 7 days. See the [privacy policy](../privacy/) for details.
+In the app: "Account" → "Delete account". Your data is removed from the server immediately and from backups within 7 days. If you no longer have the app, [delete your account by email](../delete-account/). See the [privacy policy](../privacy/) for details.
 
 ## Medical disclaimer
 

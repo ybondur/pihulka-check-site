@@ -11,6 +11,8 @@ straight from `main` with Jekyll; there is no build step of our own.
 | `/en/support/` | `en/support.md` |
 | `/uk/terms/` | `uk/terms.md` |
 | `/en/terms/` | `en/terms.md` |
+| `/uk/delete-account/` | `uk/delete-account.md` |
+| `/en/delete-account/` | `en/delete-account.md` |
 
 Links between pages are relative, so the site works on `<owner>.github.io/<repo>/`
 now and on our own domain later without changes.
@@ -58,14 +60,16 @@ new version).
 | The pages say | Where | In the code |
 | --- | --- | --- |
 | An unanswered reminder repeats until 23:59 of its day, every hour by default; 20 min, 40 min or 2 h to choose | support, "How to stop the repeats" | `DEFAULT_REMINDER_SETTINGS` in pihulka-check-be `src/types/reminder-settings.ts`; `DEFAULT_REMINDER_SETTINGS` and `REPEAT_INTERVAL_CHOICES` in pihulka-check-mobile `src/libs/settings/settings-store.ts`; `REPEAT_UNTIL_TIME` in `src/libs/doses/expand.ts` |
-| "Account" → "Delete account" removes the data from the server | support; privacy, summary and section 8 | Backend: `DELETE /users/me`. App: `deleteAccount` in pihulka-check-mobile `src/libs/authentication/session.ts` |
+| "Account" → "Delete account" removes the data from the server | support; delete-account; privacy, summary and section 8 | Backend: `DELETE /users/me`. App: `deleteAccount` in pihulka-check-mobile `src/libs/authentication/session.ts` |
 | Signing in brings medications, schedules and history back; sync between phones | support; privacy, summary | Backend: `/sync/snapshot`. App: not built yet |
 | Signing out leaves the data on the phone, and reminders keep working | privacy, section 4 | App: `signOut` in pihulka-check-mobile `src/libs/authentication/session.ts` only ends the session |
 | History older than 90 days loads from the server | privacy, section 4 | App: not built yet |
 | The reset code is valid for 15 minutes; sessions last 30 days | support; privacy, section 6 | pihulka-check-be `src/auth` |
 | Push only with an account and notifications allowed; signing out takes the phone's token off the server | privacy, summary, sections 2, 3.2, 4 | App: pihulka-check-mobile `src/libs/push`. Backend: `PUT` / `DELETE /notifications/devices` |
 | Push carries no medication data; the only push today is the test one the person asks for | privacy, summary, sections 2 and 5 | Backend: `POST /notifications/test` is the only sender, with a fixed text (`TEST_PUSH`) |
-| A push token Apple no longer accepts is deleted at once | privacy, section 6 | Backend: `PushService.sendToUser` deletes `DeviceNotRegistered` devices |
+| A push token Apple or Google no longer accepts is deleted at once | privacy, section 6 | Backend: `PushService.sendToUser` deletes the devices Expo reports as `DeviceNotRegistered`, on either platform |
+| Android push goes through Expo and Google FCM; the app sends Google the token and a Firebase installation ID, nothing else | privacy, summary, section 5 | App: `google-services.json` and `expo-notifications` in pihulka-check-mobile `app.json`; no other Firebase SDK |
+| An account is deleted by email, without the app, within 7 days | delete-account; privacy, summary and section 8 | No admin endpoint: whoever reads the support inbox deletes the `user` row (everything else cascades) |
 
 ## Preview locally
 
