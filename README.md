@@ -39,7 +39,14 @@ now and on our own domain later without changes.
 The same rules as the policy: both languages together, the version is
 `terms_version` (and `terms_version_date`) in `_config.yml`, the app sends the
 same date for `terms`, and a published version is copied to
-`uk/terms/<old version>.md` (and `en/…`) before it changes.
+`uk/terms/<old version>.md` (and `en/…`) before it changes, with the same
+front matter and the extra `../` as a policy archive. An archived pair links
+across to each other's archive (the 2026-12-01 terms to the 2026-12-01 policy
+and back): those are the versions a person accepted together.
+
+The terms cover both stores: section 10 says where the right to use the app
+comes from (Apple's EULA for the App Store, these terms for Google Play), and
+section 11 has Apple's and Google's parts.
 
 ## The support address
 

@@ -10,10 +10,10 @@ privacy_version_date:
   en: 5 December 2026
 # The terms of use's version, the same way: the date the app sends for
 # `terms` in `legal.ts`.
-terms_version: "2026-12-01"
+terms_version: "2026-12-05"
 terms_version_date:
-  uk: 1 грудня 2026 року
-  en: 1 December 2026
+  uk: 5 грудня 2026 року
+  en: 5 December 2026
 # Links between pages are relative, so the site works at any address:
 # <owner>.github.io/<repo>/ now, our own domain later.
 markdown: kramdown
