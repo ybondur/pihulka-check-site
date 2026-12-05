@@ -17,7 +17,7 @@ Write to **[{{ site.support_email }}](mailto:{{ site.support_email }})** in Engl
 
 If something isn't working, please include:
 
-- your iPhone model and iOS version;
+- your iPhone model and iOS version, or your phone model and Android version;
 - the app version (you'll find it in the app's settings);
 - what you did and what happened.
 
@@ -25,14 +25,29 @@ If something isn't working, please include:
 
 ### Reminders don't arrive
 
+On any phone:
+
+- **Open the app at least once every few days.** The app keeps at most 60 reminders scheduled in advance: that's what iOS allows, and it plans the same way on Android. Pihulka Check tops them up every time you open it, and warns you with a notification if they're running low.
+
+On iPhone:
+
 - **Allow notifications.** In iOS Settings, open Notifications → Pihulka Check and check that notifications are turned on.
 - **Allow Time Sensitive notifications.** Reminders then get through Focus modes and Do Not Disturb.
-- **Open the app at least once every few days.** iOS lets an app keep only a limited number of reminders scheduled in advance. Pihulka Check tops them up every time you open it, and warns you if they're running low.
 - **Silent mode.** When your iPhone is in silent mode, reminders arrive without sound.
+
+On Android:
+
+- **Allow notifications.** Android 13 and later ask for permission the first time you save a medication or tap "Turn on notifications" in the app's settings. After a first refusal, Android lets the app ask once more. After the second, notifications can only be turned on in the phone's settings — the app has an "Open phone settings" button for that.
+- **Allow exact times.** For reminders to arrive at their minute, Android needs a separate permission, "Alarms & reminders". Without it, Android may hold a reminder back by up to about an hour while the phone sleeps. The app offers this permission right after you allow notifications. You can also give it later in the app's settings: "Notifications" → "Reminders on time" → "Allow exact times". As soon as it's allowed, the app plans your reminders again.
+- **Check the notification channels.** Reminders come through two channels: "Dose reminders" (doses, and the reminder to open the app) and "Brushing teeth". They pop up on screen, play a sound and vibrate. In Android's notification settings for Pihulka Check, check that the channels are on and their sound hasn't been turned off.
+- **Do Not Disturb.** Reminders follow this mode. To let them through, add Pihulka Check to the Do Not Disturb exceptions (the name of the setting depends on the phone's maker).
+- **Battery saving.** On some phones — Xiaomi, Huawei, Samsung with "Sleeping apps" — battery saving delays or blocks reminders. If they arrive late, turn off battery optimisation for Pihulka Check.
 
 ### How do I stop the repeats?
 
 Respond to the reminder: mark the dose as taken, snooze it or skip it. Once you respond, the repeats for that dose stop.
+
+You can also respond with the buttons on the notification itself, on iPhone and on Android: "Taken", "Snooze" and "Skip" ("Brushed" and "Snooze" for brushing teeth). A button opens the app and records your answer.
 
 If you don't respond, the reminder repeats until 23:59 of that day: by default every hour, or every 20 minutes, 40 minutes or 2 hours if you choose. If there's still no response by the end of the day, the dose is marked as missed. You can change how often it repeats in the app's settings, and separately for each medication.
 

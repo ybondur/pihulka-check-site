@@ -77,6 +77,11 @@ new version).
 | A push token Apple or Google no longer accepts is deleted at once | privacy, section 6 | Backend: `PushService.sendToUser` deletes the devices Expo reports as `DeviceNotRegistered`, on either platform |
 | Android push goes through Expo and Google FCM; the app sends Google the token and a Firebase installation ID, nothing else | privacy, summary, section 5 | App: `google-services.json` and `expo-notifications` in pihulka-check-mobile `app.json`; no other Firebase SDK |
 | An account is deleted by email, without the app, within 7 days | delete-account; privacy, summary and section 8 | No admin endpoint: whoever reads the support inbox deletes the `user` row (everything else cascades) |
+| At most 60 reminders ahead on iPhone and Android; a notification asks to open the app when they run low | support, "Reminders don't arrive" | App: `NOTIFICATION_BUDGET` in pihulka-check-mobile `src/libs/reminders/planner.ts`, `REFILL_NOTIFICATION_ID` in `notification-ids.ts` |
+| The buttons on a reminder open the app and record the answer, on both platforms | support, "How to stop the repeats" | App: `DOSE_ACTIONS_OPEN_APP` in pihulka-check-mobile `src/libs/reminders/category.ts` |
+| Android asks for notifications on the first saved medication; after two refusals only the phone's settings, through "Open phone settings" | support, "Reminders don't arrive" | App: `ensureNotificationPermission` in pihulka-check-mobile `src/libs/reminders/permission.ts`; `src/features/Settings/useNotificationPermission.ts` |
+| Android's "Alarms & reminders" is offered right after notifications are allowed, shown as "Reminders on time" in Settings, and the reminders are planned again once it is allowed | support, "Reminders don't arrive"; terms, section 5 | App: `modules/pihulka-alarms`, `src/libs/reminders/exact-alarms.ts`, `offerExactAlarms` in `permission.ts`, `EXACT_ALARMS_STORAGE_KEY` in `reconciler.ts` |
+| Two Android channels, "Dose reminders" and "Brushing teeth": heads-up, sound, vibration | support, "Reminders don't arrive" | App: `src/libs/reminders/channels.ts` and the `reminders.channel.*` texts |
 
 ## Preview locally
 
