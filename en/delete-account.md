@@ -32,7 +32,10 @@ Write to us at **{{ site.support_email }}** from the address your account is reg
 
 ## What stays
 
-Nothing from the account stays on our server.
+- **Database backups:** the data disappears from them within 7 days of the deletion.
+- **Correspondence:** if you wrote to us, your email and our reply stay in the {{ site.support_email }} inbox as a record that the request was carried out.
+
+Nothing else from the account stays on our server.
 
 The data on the phone itself — medications, schedules, dose history — stays there until you delete the app. Your reminders keep working without an account.
 

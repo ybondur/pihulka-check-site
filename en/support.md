@@ -27,7 +27,7 @@ If something isn't working, please include:
 
 On any phone:
 
-- **Open the app at least once every few days.** The app keeps at most 60 reminders scheduled in advance: that's what iOS allows, and it plans the same way on Android. Pihulka Check tops them up every time you open it, and warns you with a notification if they're running low.
+- **Open the app at least once every few days.** The app keeps at most 60 reminders scheduled in advance, within iOS's limit of 64, and it plans the same way on Android. Pihulka Check tops them up every time you open it, and warns you with a notification if they're running low.
 
 On iPhone:
 

@@ -20,7 +20,7 @@ Version of {{ site.terms_version_date.en }} (`{{ site.terms_version }}`)
 - **A reminder may not arrive.** We aren't responsible for a missed, late or wrong reminder, or for a missed or extra dose. Don't rely on the app alone for doses that matter.
 - **You stay responsible for your treatment.** Check your medications and doses with your doctor or pharmacist.
 - **The app is free.** No ads, no in-app purchases, no subscriptions.
-- **An account is optional.** Everything essential works without one. You can delete your account in the app at any time.
+- **An account is optional.** Everything essential works without one. You can delete your account in the app at any time, or [by writing to us](../delete-account/) without it.
 - **How we handle your data** is described in the [privacy policy](../privacy/).
 
 ---
@@ -29,7 +29,7 @@ Version of {{ site.terms_version_date.en }} (`{{ site.terms_version }}`)
 
 These terms are an agreement between you and **Yaroslav Bondur**, a private individual, who builds and runs Pihulka Check ("we", "us").
 
-They apply to the Pihulka Check app for iPhone and for Android phones, on iPhone also to its home-screen widget and its Apple Watch app, and to the server that keeps accounts ("the service").
+They apply to the Pihulka Check app for iPhone and for Android phones, and to the server that keeps accounts ("the service"). On iPhone, the service also includes the app's home-screen widget and its Apple Watch app.
 
 By using the app, you accept these terms. When you create an account, we ask you to accept them explicitly and record which version you accepted.
 
@@ -80,7 +80,7 @@ You need to be **at least 16 years old** to use Pihulka Check. If you set up the
 - An account is optional. To create one, you need an email address and a password, and you accept these terms, the [privacy policy](../privacy/) and the processing of your health data.
 - Keep your password to yourself. You're responsible for what happens in your account. If you think someone else has access to it, change your password and write to us.
 - The data in your account is yours. We use it only to provide the service, as described in the [privacy policy](../privacy/).
-- You can delete your account at any time: "Account" → "Delete account", or, if you no longer have the app, [by writing to us](../delete-account/). Your data is removed from the server immediately and from backups within 7 days.
+- You can delete your account at any time: "Account" → "Delete account". Your data is then removed from the server immediately and from backups within 7 days. If you no longer have the app, [write to us](../delete-account/) and we'll delete it within 7 days.
 
 ## 8. Acceptable use
 
@@ -148,7 +148,7 @@ Nothing in these terms limits liability that the law doesn't allow to be limited
 
 ## 14. Ending the agreement
 
-You can stop at any time: delete your account in the app, and delete the app from your phone.
+You can stop at any time: delete your account in the app (or, if you no longer have the app, [by writing to us](../delete-account/)), and delete the app from your phone.
 
 ## 15. Law and disputes
 

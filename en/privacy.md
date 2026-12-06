@@ -20,7 +20,7 @@ Version of {{ site.privacy_version_date.en }} (`{{ site.privacy_version }}`)
 - **Your phone schedules the reminders itself.** They work without the internet and without our server.
 - **Push notifications from the server only with an account and only if you allow notifications.** Expo (USA) delivers them together with Apple on iPhone or Google on Android. They contain no medication data.
 - **No ads, no analytics, no trackers.** We don't sell your data or share it with advertisers.
-- **You can delete your account in the app** or, if you no longer have the app, [by writing to us](../delete-account/). Your data is removed from the server immediately and from backups within 7 days.
+- **You can delete your account in the app**: your data is removed from the server immediately and from backups within 7 days. If you no longer have the app, [write to us](../delete-account/): we'll delete the account within 7 days, and the data leaves backups within a further 7 days.
 
 ---
 
@@ -116,7 +116,7 @@ We disclose data to public authorities only when the law requires it, and only t
 
 The exceptions:
 
-- push notifications: the phone's push token and the notification text pass through Expo and Apple (iPhone) or Google (Android), including on servers in the USA;
+- push notifications: the phone's push token and the notification text pass through Expo and Apple (iPhone) or Google (Android), including on servers in the USA; on Android, Google also receives the app's installation ID (Firebase installation ID);
 - emails you send us at {{ site.support_email }}: Google stores them, including on servers outside the EU.
 
 **Why data can go to the USA.** The USA isn't a party to Convention No. 108, so these exceptions rest on their own grounds:
@@ -152,7 +152,7 @@ No system is completely secure. If a breach threatens your rights, we'll notify 
 | --- | --- |
 | **Access** — to know what data we hold | Everything we store is visible in the app. We'll send a full copy on request |
 | **Rectification** | Edit your medications, schedules or settings in the app |
-| **Erasure** | In the app: "Account" → "Delete account". Your data is removed from the server immediately and from backups within 7 days. Without the app, [write to us](../delete-account/) |
+| **Erasure** | In the app: "Account" → "Delete account". Your data is removed from the server immediately and from backups within 7 days. Without the app, [write to us](../delete-account/): we delete it within 7 days, and it leaves backups within a further 7 days |
 | **Portability** — to get your data in a machine-readable format | Write to us and we'll send you a JSON file |
 | **Withdrawing consent** to the processing of health data | Delete your account. The app keeps working on your phone without an account |
 | **Restriction and objection** | Write to us |
